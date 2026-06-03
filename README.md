@@ -17,7 +17,7 @@
 | [ WireGuard + Portmaster](#) | Self‑hosted VPN with outbound firewall and DNS control |
 | [ Suricata Custom Rules](#) | 15+ intrusion detection signatures mapped to MITRE |
 | [ Wazuh Detection Queries](#) | Custom rules for endpoint monitoring and threat detection |
-| [HS projects] (#) | Custom High School projects |
+| [HS projects](#) | Custom High School projects |
 📫 **Contact**
 [LinkedIn](https://linkedin.com/in/mihajlo-minic-028km) · [Email](mailto:mixajlo.minic@gmail.com) · [WhatsApp](https://wa.me/381641436729)
 

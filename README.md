@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  Око 80% мојих пројеката је овде. Остатак се налази на мом приватном Gitea серверу.
+  Око 80% мојих пројеката је овде. Остатак се налази на мом приватном серверу.
 </p>
 
 <p align="center">
-  About 80% of my projects are here. The rest are on my private Gitea server.
+  About 80% of my projects are here. The rest are on my private server.
 </p>
 
 ---

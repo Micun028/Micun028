@@ -19,6 +19,6 @@
 | [ Wazuh Detection Queries](#) | Custom rules for endpoint monitoring and threat detection |
 | [HS projects](#) | Custom High School projects |
 📫 **Contact**
-[LinkedIn](https://linkedin.com/in/mihajlo-minic-028km) · [Email](mailto:mixajlo.minic@gmail.com) · [WhatsApp](https://wa.me/381641436729)
+[LinkedIn](https://linkedin.com/in/mihajlominic) · [Email](mailto:mixajlo.minic@gmail.com) · [WhatsApp](https://wa.me/381641436729)
 
  **Certifications in progress**: CompTIA Security+ (Q2 2026) · ISC2 CC
